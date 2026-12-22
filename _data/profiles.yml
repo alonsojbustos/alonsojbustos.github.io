@@ -1,0 +1,5 @@
+# glyph: a character of the Academicons font; text: letters shown instead
+- { name: Google Scholar, url: "https://scholar.google.com/citations?user=lkk9LH0AAAAJ", glyph: "&#xe9d4;" }
+- { name: MathSciNet, url: "https://mathscinet.ams.org/mathscinet/MRAuthorID/1675727", text: MR }
+- { name: ORCID, url: "https://orcid.org/0009-0006-0189-8109", glyph: "&#xe9d9;" }
+- { name: ResearchGate, url: "https://www.researchgate.net/profile/Alonso-Bustos", glyph: "&#xe95e;" }

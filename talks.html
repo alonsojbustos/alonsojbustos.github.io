@@ -1,0 +1,32 @@
+---
+layout: page
+title: Talks and notes
+heading: Talks
+description: Talks and personal notes by Alonso J. Bustos.
+permalink: /talks/
+---
+{% assign years = site.data.talks | group_by: "year" %}
+{% for y in years %}
+<section class="year">
+<h2>{{ y.name }}</h2>
+<div class="talks">
+{% for t in y.items %}
+<article>
+<h3>{{ t.title }}</h3>
+<p><i>{{ t.event }}</i>, {{ t.place }}</p>
+{% if t.slides %}<p>{% assign first = t.slides | slice: 0 %}<a class="link" href="{% if first == '/' %}{{ t.slides | relative_url }}{% else %}{{ t.slides }}{% endif %}">Slides</a></p>{% endif %}
+</article>
+{% endfor %}
+</div>
+</section>
+{% endfor %}
+<h2 class="title" id="notes">Notes</h2>
+<div class="notes">
+{% for n in site.data.notes %}{% assign file = n.file | relative_url | replace: ' ', '%20' %}
+<article>
+<h3><a href="{{ file }}">{{ n.title }}</a></h3>
+<p>{{ n.text }}</p>
+<p><a class="link" href="{{ file }}">PDF</a></p>
+</article>
+{% endfor %}
+</div>

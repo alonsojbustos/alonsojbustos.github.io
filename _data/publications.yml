@@ -1,0 +1,74 @@
+# Newest first; entries of the same year must be together.
+# Use journal + details for papers, and type + details for anything else.
+# figure: name of assets/figures/NAME.jpg (3:2 thumbnail) and assets/figures/NAME-full.jpg
+
+- title: A posteriori error analysis of two mixed formulations for a coupled Brinkman–Forchheimer and convection-diffusion-reaction system
+  year: 2027
+  with: [Sergio Caucao]
+  journal: J. Comput. Appl. Math.
+  details: 494, Paper No. 118277
+  url: https://doi.org/10.1016/j.cam.2026.118277
+  figure: bustos-caucao-aposteriori
+
+- title: A perturbed threefold saddle-point formulation yielding new mixed finite element methods for poroelasticity with reduced symmetry
+  year: 2026
+  with: [Gabriel N. Gatica, Ricardo Ruiz-Baier, Benjamín Venegas]
+  journal: "ESAIM: Math. Model. Numer. Anal."
+  details: 60 (6), 2769–2801
+  url: https://doi.org/10.1051/m2an/2026082
+  figure: bustos-gatica-ruiz-venegas
+
+- title: Mixed-primal and fully-mixed formulations for the convection-diffusion-reaction system based upon Brinkman–Forchheimer equations
+  year: 2026
+  with: [Sergio Caucao, Gabriel N. Gatica]
+  journal: Comput. Math. Appl.
+  details: 207, 222–249
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0898122126000775
+  figure: bustos-caucao-gatica
+
+- title: Fully mixed finite element methods for the coupling of viscoelasticity and reaction-diffusion models
+  year: 2026
+  with: [Jeonghun J. Lee, Ricardo Ruiz-Baier]
+  type: Preprint
+  details: arXiv:2610.03317
+  url: https://arxiv.org/abs/2610.03317
+  figure: bustos-lee-ruiz
+
+- title: Stress- and pseudostress-based mixed finite element methods for nearly incompressible Biot poroelasticity models
+  year: 2026
+  with: [Lady Angelo, Gabriel N. Gatica, Ricardo Ruiz-Baier]
+  type: Preprint
+  details: Universidad de Concepción
+  url: https://www.ci2ma.udec.cl/publicaciones/prepublicaciones/prepublicacionen.php?id=653
+  figure: angelo-bustos-gatica-ruiz
+
+- title: Risk-averse optimization under distributional uncertainty with Rockafellian relaxation
+  year: 2026
+  with: [Harbir Antil, Sean P. Carney, Benjamín Venegas]
+  type: Preprint
+  details: arXiv:2604.00226
+  url: https://arxiv.org/abs/2604.00226
+  figure: antil-bustos-carney-venegas
+
+- title: New fully mixed finite element methods for the coupled convective Brinkman–Forchheimer and nonlinear transport equations
+  year: 2025
+  with: [Sergio Caucao, Gabriel N. Gatica, Benjamín Venegas]
+  journal: J. Sci. Comput.
+  details: 104, Paper No. 64
+  url: https://link.springer.com/article/10.1007/s10915-025-02958-2
+  figure: bustos-caucao-gatica-venegas
+
+- title: A Banach space mixed formulation for the unsteady Brinkman problem with spatially varying porosity
+  year: 2025
+  with: [Sergio Caucao]
+  type: Preprint
+  details: Universidad de Concepción
+  url: https://www.ci2ma.udec.cl/publicaciones/prepublicaciones/prepublicacion.php?id=597
+  figure: bustos-caucao
+
+- title: A Banach space mixed formulation for the unsteady Brinkman problem with spatially varying porosity
+  year: 2025
+  type: Undergraduate thesis
+  details: Universidad de Concepción. Supervised by Sergio Caucao
+  url: https://repositorio.udec.cl/items/bc57f140-1aec-435e-b914-1752e345c409
+  figure: thesis
