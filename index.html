@@ -1,0 +1,36 @@
+---
+---
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+<div class="home">
+<main>
+<h1>{{ site.title }}</h1>
+<p>Welcome to my page. I am a PhD student in mathematics at George Mason University, working on finite element methods for partial differential equations.</p>
+<nav class="buttons" aria-label="Pages">
+{% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+{% endfor %}</nav>
+<div class="round">
+{% for p in site.data.profiles %}<a href="{{ p.url }}" aria-label="{{ p.name }}" title="{{ p.name }}">{% include profile-icon.html profile=p %}</a>
+{% endfor %}</div>
+</main>
+<section class="flow" id="flow" aria-label="Flow around my photo" data-kernel="{{ '/assets/flow/lbm.wasm' | relative_url }}">
+<canvas aria-hidden="true"></canvas>
+<div class="fade" aria-hidden="true"></div>
+<img src="{{ '/assets/images/alonso-bustos.jpg' | relative_url }}" alt="{{ site.title }}" width="900" height="900" draggable="false">
+<div class="controls" hidden>
+<p class="equation" aria-hidden="true">∂<sub>𝑡</sub>𝐮 + (𝐮 ⋅ ∇)𝐮 − 𝜈 Δ𝐮 + 𝜈 𝜅<sup>−1</sup> 𝐮 + ∇𝑝 = 0</p>
+<div class="sliders">
+<label><span>viscosity 𝜈 = <output id="nu-value"></output></span><input id="nu" type="range" min="-2.4" max="-1.2" step="0.01" value="-2.25" autocomplete="off"></label>
+<label><span>permeability 𝜅 = <output id="kappa-value"></output></span><input id="kappa" type="range" min="-3.4" max="1" step="0.02" value="0" autocomplete="off"></label>
+</div>
+<p class="hint">Reynolds number <output id="reynolds"></output>. <span class="stir mouse">Move the pointer to stir the flow.</span><span class="stir touch">Slide a finger sideways to stir the flow.</span></p>
+</div>
+</section>
+</div>
+<script src="{{ '/assets/js/flow.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>
